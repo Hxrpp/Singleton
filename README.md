@@ -44,11 +44,4 @@ Quando várias threads chamam getInstance() ao mesmo tempo, existe risco de cria
 
 Para evitar isso, a criação precisa ser envolvida por um mecanismo de sincronização, garantindo que apenas uma thread execute o bloco crítico por vez.
 
-classDiagram
-    class GerenciadorDePreferencias {
-        - static unicaInstancia : GerenciadorDePreferencias
-        - GerenciadorDePreferencias()
-        + static obterInstancia() : GerenciadorDePreferencias
-        + getCorTema() : String
-        + definirCorTema(cor : String)
-    }
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/7c9d2388-5421-4c65-bbef-435c53a966dc" />

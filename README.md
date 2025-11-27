@@ -44,4 +44,6 @@ Quando várias threads chamam getInstance() ao mesmo tempo, existe risco de cria
 
 Para evitar isso, a criação precisa ser envolvida por um mecanismo de sincronização, garantindo que apenas uma thread execute o bloco crítico por vez.
 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/7c9d2388-5421-4c65-bbef-435c53a966dc" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/394d516e-58be-4834-abc0-c8abf56f45d2" />
+
+
